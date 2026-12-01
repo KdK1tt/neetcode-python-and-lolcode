@@ -34,9 +34,14 @@ jobs:
       - name: Setup LOLCODE
         uses: fabasoad/setup-lolcode-action@v1.2.4
 
-      - name: Run all LOLCODE solutions
+      - name: Run and verify all LOLCODE solutions
         run: |
           find . -name "*.lol" | sort | while read -r file; do
-            echo "=== Running $file ==="
-            lci "$file"
+            dir=$(dirname "$file")
+            echo "=== Testing $file ==="
+            if [ -f "$dir/expected.txt" ]; then
+              diff -u "$dir/expected.txt" <(lci "$file")
+            else
+              lci "$file"
+            fi
           done
