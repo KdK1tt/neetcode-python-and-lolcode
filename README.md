@@ -3,7 +3,7 @@
 [![CI](https://github.com/KdK1tt/neetcode-python-and-lolcode/actions/workflows/ci.yml/badge.svg)](https://github.com/KdK1tt/neetcode-python-and-lolcode/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Technical interview prep—with moral support. Every problem in this repository is solved twice:
+Technical interview prep with moral support. Every problem in this repository is solved twice:
 
 1. **Idiomatic Python 3 (`solution.py`):** Clean, optimal time/space complexity for real-world technical screens.
 2. **LOLCODE (`solution.lol`):** Translated into LOLCODE (`HAI 1.2` / `lci`) to keep things FUN and force a deeper understanding of memory, loops, and state without modern standard-library crutches.
