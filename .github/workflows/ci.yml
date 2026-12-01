@@ -36,7 +36,7 @@ jobs:
 
       - name: Run and verify all LOLCODE solutions
         run: |
-          find . -name "*.lol" | sort | while read -r file; do
+          find . -path "./lci_*" -prune -o -name "solution.lol" -print | sort | while IFS= read -r file; do
             dir=$(dirname "$file")
             echo "=== Testing $file ==="
             if [ -f "$dir/expected.txt" ]; then
