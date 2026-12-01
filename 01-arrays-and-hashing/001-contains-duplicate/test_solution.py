@@ -1,4 +1,4 @@
-from .solution import contains_duplicate
+from solution import contains_duplicate
 
 
 def test_contains_duplicate():
